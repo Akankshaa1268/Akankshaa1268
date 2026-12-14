@@ -9,12 +9,8 @@
 
 ### 🙋‍♀️ About me
 
-- 💼 **Forward Deployed Engineer Intern @ 108 Systems**: building Gen AI features (RAG pipelines, MCP agent workflows) with React, TypeScript & Node.js
-- 🚀 Built **InterviewEasy**, an interview-prep platform with **20K+ users** (Next.js + Supabase)
-- 🧠 **LeetCode Knight (1867)** · **Codeforces Pupil** · 1000+ problems solved · mentored 100+ students in DSA/CP
-- 🏆 **1st place, HACKAVENSIS 2026** (1200+ participants) · HPAIR Asia Delegate 2025 · Infosys STEM Stars Scholar
-- 🎤 Event Lead, **GDG on Campus IGDTUW**
-- 🌱 Open source: GSSoC 2024 contributor, now preparing for **GSoC 2027** & **LFX Mentorship**
+- 💼 **Forward Deployed Engineer Intern @ 108 Systems**
+- 🏆 **1st place, HACKAVENSIS 2026** (1200+ participants) · HPAIR Asia Delegate 2025 & 2026 
 - 📫 Reach me at **[akankshapal1207@gmail.com](mailto:akankshapal1207@gmail.com)**
 
 ---
