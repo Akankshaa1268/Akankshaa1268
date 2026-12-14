@@ -6,7 +6,7 @@
 
 ### About me
 
--  **Forward Deployed Engineer Intern @ 108 Systems**
+-  **Working as Forward Deployed Engineer Intern**
 -  **1st place, HACKAVENSIS 2026** (1200+ participants) · HPAIR Asia Delegate 2025 & 2026 
 -  Reach me at **[akankshapal1207@gmail.com](mailto:akankshapal1207@gmail.com)**
 
