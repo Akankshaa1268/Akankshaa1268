@@ -19,8 +19,7 @@
   <br/>
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,supabase,postgres,mongodb,firebase,tensorflow,vercel,cloudflare,git,github&perline=12" alt="backend, AI and tools" />
 </p>
-
-**Also:** Keras · MediaPipe · RAG pipelines · MCP agents · Razorpay
+**Also:** Keras · Gemini · MediaPipe · RAG pipelines · MCP agents · Razorpay
 
 ---
 ---
