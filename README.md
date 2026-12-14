@@ -1,5 +1,5 @@
-<h1 align="center">Hi, I'm Akanksha Pal 👋</h1>
-<h3 align="center">Full-stack & Gen AI developer · CSE @ IGDTUW '28 · Competitive programmer · Open source contributor</h3>
+<h1 align="center">Hi, I'm Akanksha👋</h1>
+<h3 align="center">Full-stack & AI Engineer  · CSE @ IGDTUW '28 · Competitive programmer · Open source contributor</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Akankshaa1268&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
@@ -7,11 +7,11 @@
 
 ---
 
-### 🙋‍♀️ About me
+### About me
 
-- 💼 **Forward Deployed Engineer Intern @ 108 Systems**
-- 🏆 **1st place, HACKAVENSIS 2026** (1200+ participants) · HPAIR Asia Delegate 2025 & 2026 
-- 📫 Reach me at **[akankshapal1207@gmail.com](mailto:akankshapal1207@gmail.com)**
+-  **Forward Deployed Engineer Intern @ 108 Systems**
+-  **1st place, HACKAVENSIS 2026** (1200+ participants) · HPAIR Asia Delegate 2025 & 2026 
+-  Reach me at **[akankshapal1207@gmail.com](mailto:akankshapal1207@gmail.com)**
 
 ---
 
