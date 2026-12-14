@@ -83,12 +83,4 @@
 </p>
 
 ---
-
-### 📫 Reach me
-
-<p align="left">
-  <a href="https://akankshap.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:akankshapal1207@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
 <p align="center"><i>Fewer commits here lately: more learning, more building, more growing elsewhere. 🌱</i></p>
