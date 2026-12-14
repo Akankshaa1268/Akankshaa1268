@@ -1,9 +1,6 @@
 <h1 align="center">Hi, I'm Akanksha👋</h1>
 <h3 align="center">Full-stack & AI Engineer  · CSE @ IGDTUW '28 · Competitive programmer · Open source contributor</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akankshaa1268&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
 
 ---
 
@@ -38,9 +35,6 @@
   <img height="150" src="https://streak-stats.demolab.com?user=Akankshaa1268&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akankshaa1268&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
-</p>
 
 
 ---
