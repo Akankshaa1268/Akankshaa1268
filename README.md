@@ -68,13 +68,6 @@
 
 ---
 
-### 🚀 Featured projects
-
-| Project | What it does | Built with |
-|---|---|---|
-| **InterviewEasy** | Interview-prep platform with **20K+ users**: DSA sheets, roadmaps, 1:1 mentor bookings, 3,400+ item prep library, Razorpay payments | Next.js, Supabase, Tailwind, Cloudflare R2 |
-| **Prism** | Gamified learning for neurodivergent children with real-time engagement tracking via MediaPipe and a parent/therapist dashboard | React, MediaPipe, Firebase, Node.js |
-| **NeuroLens** | Turns 2D brain MRI slices into 3D digital twins with a 3D U-Net for tumor segmentation, plus a Gemini clinician chat | React, TypeScript, FastAPI, TensorFlow |
 
 ---
 
